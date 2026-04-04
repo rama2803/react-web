@@ -1,0 +1,76 @@
+.todo-page {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.todo-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.todo-form input[type="text"] {
+  flex: 1;
+  min-width: 180px;
+  padding: 8px;
+}
+
+.todo-form button {
+  background-color: #61dafb;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  padding: 8px 14px;
+}
+
+.todo-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.todo-list li {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  padding: 12px;
+}
+
+.todo-list li.completed .todo-main span {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.todo-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.todo-main label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.description {
+  margin: 0 0 8px 24px;
+  color: #555;
+}
+
+.delete-btn {
+  background-color: #ff4d4f;
+  border: none;
+  border-radius: 4px;
+  color: #fff;
+  cursor: pointer;
+  padding: 6px 10px;
+}
+
+.error {
+  color: #c00;
+}
